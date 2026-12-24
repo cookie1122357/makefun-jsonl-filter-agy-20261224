@@ -1,3 +1,4 @@
+// JSONL object filter for Node 22: keeps only valid JSON object lines.
 const fs = require("fs");
 const path = require("path");
 
@@ -25,4 +26,5 @@ function main() {
   fs.writeFileSync(path.join(outDir, outName), kept.length ? kept.join("\n") + "\n" : "");
 }
 
+// Execute the JSONL object filter entrypoint.
 main();
